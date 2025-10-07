@@ -7,10 +7,12 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+import android.util.Log;
 
 public class MainActivity extends AppCompatActivity {
 
     @Override
+
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
@@ -21,7 +23,13 @@ public class MainActivity extends AppCompatActivity {
             return insets;
 
         });
+
+
         // This is my first Java commit in Git project
         System.out.println("Project with Git version control");
     }
+    public void session1Method() {
+        // Method added in Session1 branch
+        Log.d("Git", "Session1 branch method");
+
 }
