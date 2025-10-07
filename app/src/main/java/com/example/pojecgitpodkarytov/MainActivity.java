@@ -24,4 +24,8 @@ public class MainActivity extends AppCompatActivity {
         // This is my first Java commit in Git project
         System.out.println("Project with Git version control");
     }
+    public void session3Method() {
+        // Method added in Session3 branch
+        Log.i("Git", "Session3 branch method");
+    }
 }
